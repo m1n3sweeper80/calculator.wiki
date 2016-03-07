@@ -1,3 +1,3 @@
 [[Home|home]]
 ---
-[[Marketing Specification|Marketing-Specification]]
+[[Marekting Specification|Marekting-Specification]]
