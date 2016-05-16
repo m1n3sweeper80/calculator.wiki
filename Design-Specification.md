@@ -8,4 +8,4 @@ The main window will use the following layout:
 | **2** | 7 | 8 | 9 | × |
 | **3** | 4 | 5 | 6 | &ndash; |
 | **4** | 1 | 2 | 3 | + |
-| **5** | 0 | 0 | . | = |
+| **5** | 0 | 0 | = | = |
