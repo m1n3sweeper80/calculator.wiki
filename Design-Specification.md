@@ -10,6 +10,8 @@ The main window will use the following layout:
 | **4** | 1 | 2 | 3 | + |
 | **5** | 0 | 0 | = | = |
 
+The repeated zeros and equals are to signify that the button will span multiple columns for those buttons.
+
 #Calculation Components
 1. Display
   * This is what is displayed to the user of either their current input (left or right operand) or the result of the calculation (which is really the left operand).
