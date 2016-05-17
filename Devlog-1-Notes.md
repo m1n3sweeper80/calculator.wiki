@@ -10,5 +10,5 @@
     2. Finder
 3. Login to web accounts
 4. Clone repo with new JavaFX project in NetBeans
-    1. [Using Git Support in NetBeans IDE](https://netbeans.org/kb/docs/ide/git.html). Sections used:
-        * [Cloning a Git Repository](https://netbeans.org/kb/docs/ide/git.html#clone)
+    1. <a href="https://netbeans.org/kb/docs/ide/git.html" target="_blank">Using Git Support in NetBeans IDE</a>. Sections used:
+        * <a href="https://netbeans.org/kb/docs/ide/git.html#clone" target="_blank">Cloning a Git Repository</a>
