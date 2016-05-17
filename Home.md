@@ -2,6 +2,7 @@ Welcome to the calculator wiki!
 
 #Documents
 * [[Marketing Specification|Marekting-Specification]]
+* [[Design Specification|Design-Specification]]
 
 #Tools
 * [Oracle NetBeans 8.1](https://netbeans.org/)
