@@ -3,7 +3,7 @@ The main window will use the following layout:
 
 <table>
 <tbody align="center">
-<tr><th width="60">&nbsp;</th><th width="60">0</th><th width="60">1</th><th width="60">2</th><th width="60">3</th></tr>
+<tr><th width="50">&nbsp;</th><th width="50">0</th><th width="50">1</th><th width="50">2</th><th width="50">3</th></tr>
 <tr><th>0</th><td colspan="4">Display</td></tr>
 <tr><th>1</th><td>AC</td><td>C</td><td>⁺/₋</td><td>÷</td></tr>
 <tr><th>2</th><td>7</td><td>8</td><td>9</td><td>×</td></tr>
@@ -41,3 +41,8 @@ The main window will use the following layout:
 6. Result
   * This is calculated when the user selects the equals button, which is the result of the current operands and operation. If there is no operation, then the result is just the left operand.
   * The result will just be the new left operand, but it will not replace the right operand.
+7. Sign of a Number
+  * When the user is done entering the number for the current operand, then the user may select the sign or "⁺/₋" button to toggle the sign of the entered number.
+  * The sign of zero is neither positive nor negative and is always displayed with no sign.
+  * Positive sign is not shown.
+  * After the user selects the sign button and selects a digit button, then the current operand is cleared and updated with the selected digit.
