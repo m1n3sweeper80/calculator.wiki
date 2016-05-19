@@ -38,27 +38,57 @@ The main window will use the following layout:
 #State Machine
 1. Initialize (before user input)
   * The left and right operand registers are set to their default values of zero.
-  * The sign flag is set to false.
-  * The result flag is set to false.
+  * The current operand register is set to left.
+  * The done entering number flag is set to false.
   * The operation register is set to none.
-  * The display is set to the left operand.
+  * The display is set to the current operand.
   * The state is changed to "Left Operand".
 2. Left Operand
   * User selects:
   1. Digit button (0-9):
-    * If the sign flag is false and result flag is false,
-      * Multiplies the display by 10 and then adds the digit value to the display.
-    * If the sign flag is true or the result flag is true,
-      * Sets the sign flag to false.
-      * Sets the result flag to false.
-      * Sets the display to digit value.
+    * If the done entering number flag is false,
+      * Multiplies the current operand by 10 and then adds the selected digit value to the current operand.
+    * If the done entering number flag is true,
+      * Sets the done entering number flag to false.
+      * Sets the current operand register to the selected digit value.
+    * Updates the display to the current operand register.
   2. Sign button:
-    * Sets the sign flag to true.
-    * Multiplies the display by negative one (-1).
+    * Sets the done entering number flag to true.
+    * Multiplies the current operand register by negative one (-1).
+    * Updates the display to the current operand register.
   3. Equals button:
-    * Sets the result flag to true.
-    * Stores the display to the left operand register.
+    * Sets the done entering number flag to true.
   4. Operation button (+, &ndash;, ×, ÷):
     * Stores which operation button was selected in the operation register.
-    * Sets the result flag to true.
+    * Sets the done entering number flag to true.
+    * Sets the current operand register to right.
+    * The state is changed to "Right Operand".
+3. Right Operand
+  * User selects:
+  1. Digit button (0-9):
+    * If the done entering number flag is false,
+      * Multiplies the current operand by 10 and then adds the selected digit value to the current operand.
+    * If the done entering number flag is true,
+      * Sets the done entering number flag to false.
+      * Sets the current operand register to the selected digit value.
+    * Updates the display to the current operand register.
+  2. Sign button:
+    * Sets the done entering number flag to true.
+    * Multiplies the current operand register by negative one (-1).
+    * Updates the display to the current operand register.
+  3. Equals button:
+    * Sets the done entering number flag to true.
+    * Stores the current operand value into the right operand register.
+    * Calculates the operation with the left and right operands and stores the result in the left operand.
+    * Sets the current operand register to left.
+    * Updates the display with the current operand register.
+    * The state is changed to "Left Operand".
+  4. Operation button (+, &ndash;, ×, ÷):
+    * Sets the done entering number flag to true.
+    * Stores the current operand value into the right operand register.
+    * Calculates the operation with the left and right operands and stores the result in the left operand.
+    * Sets the current operand register to left.
+    * Updates the display with the current operand register.
+    * Stores which operation button was selected in the operation register.
+    * Sets the current operand register to right.
     * The state is changed to "Right Operand".
